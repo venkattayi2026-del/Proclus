@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1785019133238,
+      "tag": "0000_strong_blizzard",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1785022186338,
+      "tag": "0001_common_galactus",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785066065918,
+      "tag": "0002_common_hannibal_king",
+      "breakpoints": true
+    }
+  ]
+}
